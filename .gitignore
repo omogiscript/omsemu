@@ -14,3 +14,4 @@ omogi.json.bak
 *.ilk
 *.apk
 *.idsig
+/roms/
