@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_main.oms
+// src/cores/n64/n64_main.oms
 // n64/n64_main.oms  Public API of the core (mirrors the ps1* functions emu.oms already calls for PS1).
 //   n64Boot(path)            reset + load ROM + HLE boot. false = could not load.
 //   n64Frame()               run one video frame (1,562,500 CPU cycles) and refresh the picture. Does nothing but redraw while stopped.

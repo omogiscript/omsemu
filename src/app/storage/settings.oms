@@ -1,12 +1,12 @@
-// examples/programs/gb/app/storage/settings.oms
-// [emu] examples/programs/gb/app/storage/settings.oms: user settings and the global buffers. Included by emu.oms (textual paste, order matters).
+// ./app/storage/settings.oms
+// [emu] ./app/storage/settings.oms: user settings and the global buffers. Included by emu.oms (textual paste, order matters).
 // ---- settings ----
 // Optional ROM to start straight into ("" = show the game library).
 let ROM_PATH: char* = "";
 // Data folder override ("" = portable "data" folder beside the exe, else %APPDATA%/OmogiEmu).
 let DATA_DIR: char* = "";
 // PlayStation BIOS (512 KB), relative to the launch folder. If it is missing, PS1 programs use the small stand-in kernel.
-let PS1_BIOS: char* = "examples/programs/gb/cores/ps1/bios.bin";
+let PS1_BIOS: char* = "src/cores/ps1/bios.bin";
 let PAD_H: int = 190;         // height of the d-pad + A/B row of the on-screen pad panel (plus 8+8 padding)
 let PAD_TOP_H: int = 96;      // the centre strip above it (shoulders, Select/Start); GB games only use 52 of it
 // Space above the title bar for the Android status bar / camera cutout (the app draws edge to edge). Set by applyTheme() on

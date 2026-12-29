@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_bus.oms
+// src/cores/ps1/ps1_bus.oms
 // ps1/ps1_bus.oms  physical memory map + I/O routing. Include AFTER every device file (irq, gpu, timers, spu, pad, cdrom, dma).
 // Address translation: phys = addr & 0x1FFFFFFF (KUSEG / KSEG0 / KSEG1 all map to the same physical space).
 // RAM 0x00000000..0x007FFFFF (2 MB mirrored x4), expansion 1 0x1F000000, scratchpad 0x1F800000, I/O 0x1F801000..,

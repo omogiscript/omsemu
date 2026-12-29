@@ -1,5 +1,5 @@
-// examples/programs/gb/app/storage/data_dir.oms
-// [emu] examples/programs/gb/app/storage/data_dir.oms: profile globals, data folder, path helpers. Included by emu.oms (textual paste, order matters).
+// ./app/storage/data_dir.oms
+// [emu] ./app/storage/data_dir.oms: profile globals, data folder, path helpers. Included by emu.oms (textual paste, order matters).
 // Profiles: profile N (0-based) keeps its files in <data>/profiles/<N+1>/ (see "Data" at the top).
 let PROF: int = 0;
 let PCOUNT: int = 0;

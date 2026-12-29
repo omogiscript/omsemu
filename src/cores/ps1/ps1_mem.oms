@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_mem.oms
+// src/cores/ps1/ps1_mem.oms
 // ps1/ps1_mem.oms  (textually pasted into ps1.oms with `include`; do not import this file on its own)
 // Constants, memory arrays, CPU register file and the small helpers every other ps1_*.oms file uses.
 // Convention (same as gba.oms): every 32-bit value lives in an i64 holding 0..0xFFFFFFFF. Use s32() to get the signed value.

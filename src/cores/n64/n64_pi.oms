@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_pi.oms
+// src/cores/n64/n64_pi.oms
 // n64/n64_pi.oms  Peripheral Interface (base 0x04600000): cartridge <-> RDRAM DMA.
 // Regs: 00 DRAM_ADDR | 04 CART_ADDR | 08 RD_LEN (RDRAM -> cart, used for saves) | 0C WR_LEN (cart -> RDRAM, the usual one) | 10 STATUS | 14.. timing regs (stored only)
 // DMA completes instantly here and raises the PI interrupt at once (real hardware takes time; if a game breaks on that, delay the raise by a few thousand cycles).

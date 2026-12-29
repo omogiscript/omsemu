@@ -1,4 +1,4 @@
-// examples/programs/gb/app/platform/audio_al.oms
+// ./app/platform/audio_al.oms
 // audio_al.oms
 // General purpose PCM stream output on OpenAL Soft (standard/1/c/openal.oms), shared by every emulator core.
 // Signed 16-bit samples, mono or stereo (stereo is interleaved L, R, L, R ...). One "frame" = one sample per channel.

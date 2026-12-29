@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_cp1.oms
+// src/cores/n64/n64_cp1.oms
 // n64/n64_cp1.oms  COP1 = the FPU. FPR slots are raw 64 bit patterns. Status.FR (bit 26) picks the register model:
 //   FR = 1: 32 registers of 64 bits.   FR = 0: 16 even/odd pairs; a double lives in an even register (low word) + the next odd register (high word).
 // Singles always use the low 32 bits of the slot. Float <-> bits uses pointer casts on scratch arrays (N64_FS / N64_FQ in n64_mem.oms).

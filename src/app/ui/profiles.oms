@@ -1,5 +1,5 @@
-// examples/programs/gb/app/ui/profiles.oms
-// [emu] examples/programs/gb/app/ui/profiles.oms: profiles, legacy migration, openProfile. Included by emu.oms (textual paste, order matters).
+// ./app/ui/profiles.oms
+// [emu] ./app/ui/profiles.oms: profiles, legacy migration, openProfile. Included by emu.oms (textual paste, order matters).
 function profName(i: int) => char* {
     return (&PNAME[i * 24]) as char*;
 }

@@ -1,5 +1,5 @@
-// examples/programs/gb/app/library/thumbs.oms
-// [emu] examples/programs/gb/app/library/thumbs.oms: thumbnails and PS1 Auto-state globals. Included by emu.oms (textual paste, order matters).
+// ./app/library/thumbs.oms
+// [emu] ./app/library/thumbs.oms: thumbnails and PS1 Auto-state globals. Included by emu.oms (textual paste, order matters).
 // PS1 state thumbnails are always 160 x 120 RGBA (the PS1 picture size changes with the video mode).
 let PTHB: u8[76800];
 

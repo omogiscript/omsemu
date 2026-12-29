@@ -1,4 +1,4 @@
-// examples/programs/gb/emu.oms
+// ./emu.oms
 // Omogi Emu: emulator front end (library, profiles, on-screen pad, save states, themes). Cores today: Game Boy, Game Boy Color,
 // Game Boy Advance, PlayStation and Nintendo 64 (experimental). Each core lists its file types (gbExtensions() etc. in the
 // core file); emu/cores.oms picks the core from them. A path no core lists is tried as a Game Boy ROM.
@@ -7,9 +7,9 @@
 // Adding a core: see cores/core_api.oms.
 // branch in the game screen and a saveState/loadState pair (see saveStateFile / loadStateFile). Sound goes through audio_al.oms.
 //
-// Run:    .\bin\Release-windows-x86_64\oms.exe examples/programs/gb/emu.oms
+// Run:    .\bin\Release-windows-x86_64\oms.exe ./emu.oms
 //         (set ROM_PATH below, pass a ROM as an argument, or type a path in the window and press Enter)
-// Build:  .\bin\Release-windows-x86_64\oms.exe --make -o emu.exe examples/programs/gb/emu.oms
+// Build:  .\bin\Release-windows-x86_64\oms.exe --make -o emu.exe ./emu.oms
 //         then drop a .gb / .gba file onto emu.exe, or run: emu.exe game.gba
 //
 // Library: opens first; recent games, search, platform filter, favourites, sort, last-frame thumbnails (per profile, see "Data" below).
@@ -61,12 +61,12 @@ include "./app/storage/settings.oms";
 include "./app/ui/palettes.oms";
 include "./app/storage/rom_io.oms";
 include "./app/storage/data_dir.oms";
-include "./cores/core_api.oms";
-include "./cores/registry.oms";
-include "./cores/gb/frontend.oms";      // new
-include "./cores/gba/frontend.oms";     // new
-include "./cores/ps1/frontend.oms";     // new
-include "./cores/n64/frontend.oms"; 
+include "src/cores/core_api.oms";
+include "src/cores/registry.oms";
+include "src/cores/gb/frontend.oms";      // new
+include "src/cores/gba/frontend.oms";     // new
+include "src/cores/ps1/frontend.oms";     // new
+include "src/cores/n64/frontend.oms"; 
 include "./app/library/archive.oms";
 include "./app/library/game_load.oms";
 include "./app/library/library_data.oms";
@@ -82,11 +82,11 @@ include "./app/ui/ui_helpers.oms";
 include "./app/ui/controls.oms";    // data-driven on-screen controls (per-core layouts)
 include "./app/session/audio_debug.oms";
 let G_DTMAX: int = 0;          // debug: longest gap between emulation loops
-include "./cores/gb/plugin.oms";
-include "./cores/gba/plugin.oms";
-include "./cores/ps1/plugin.oms";
-include "./cores/n64/plugin.oms";
-include "./cores/plugins.oms";
+include "src/cores/gb/plugin.oms";
+include "src/cores/gba/plugin.oms";
+include "src/cores/ps1/plugin.oms";
+include "src/cores/n64/plugin.oms";
+include "src/cores/plugins.oms";
 include "./app/session/emu_thread.oms";
 
 function argIs(a: char*, b: char*) => bool {
@@ -197,8 +197,8 @@ function main(argc: int, argv: char**) => int {
     spH.grow = 1.0;
     let profBtn: UI.Node* = tbBtn(lTools, "Profile");
     let addB: UI.Node* = tbBtn(lTools, "Add game");
-    let scanB: UI.Node* = iconBtn(lTools, "tbb tbicon", "examples/programs/gb/assets/icons/scan.svg");
-    let ctrlB: UI.Node* = iconBtn(lTools, "tbb tbicon", "examples/programs/gb/assets/icons/controls.svg");
+    let scanB: UI.Node* = iconBtn(lTools, "tbb tbicon", "src/assets/icons/scan.svg");
+    let ctrlB: UI.Node* = iconBtn(lTools, "tbb tbicon", "src/assets/icons/controls.svg");
     let logB: UI.Node* = tbBtn(lTools, "Log");            // debug log screen; only shown while Debug is on
     logB.setAttr("hidden", "hidden");
     addB.setAttr("class", "tbb tbp");
@@ -210,10 +210,10 @@ function main(argc: int, argv: char**) => int {
     side.setAttr("class", "side");
     let libMain: UI.Node* = libScr.box();          // right: toolbar and games
     libMain.setAttr("class", "lib-main");
-    let cAll: UI.Node* = iconBtn(side, "chip", "examples/programs/gb/assets/icons/all.svg");
+    let cAll: UI.Node* = iconBtn(side, "chip", "src/assets/icons/all.svg");
     let cPlat: UI.Node*[20];                       // one filter button per platform: 0..CORE_N
     for (p in 0..<CORE_N + 1) { cPlat[p] = iconBtn(side, "chip", coreAt(p).icon(p)); }
-    let cFav: UI.Node* = iconBtn(side, "chip", "examples/programs/gb/assets/icons/fav.svg");
+    let cFav: UI.Node* = iconBtn(side, "chip", "src/assets/icons/fav.svg");
     let libTop: UI.Node* = libMain.box();
     libTop.setAttr("class", "lib-top");
     let cntL: UI.Node* = libTop.label("");
@@ -509,7 +509,7 @@ function main(argc: int, argv: char**) => int {
     let gTools: UI.Node* = tools.row();
     gTools.gap = 6.0;
     gTools.grow = 1.0;
-    let backB: UI.Node* = iconBtn(gTools, "tbb tbicon", "examples/programs/gb/assets/icons/back.svg");
+    let backB: UI.Node* = iconBtn(gTools, "tbb tbicon", "src/assets/icons/back.svg");
     mbGame.init(&ui, gTools);
     if (isAndroid) {
         mGAll.addSub("File", &mGFile); mGAll.addSub("Emulation", &mEmu); mGAll.addSub("View", &mGView); mGAll.addSub("Help", &mHelp);
@@ -526,17 +526,17 @@ function main(argc: int, argv: char**) => int {
     pauseB.setAttr("data-nodrag", "1");
     let pauseIm: UI.Node* = pauseB.newChild("img");
     pauseIm.setAttr("class", "ico");
-    pauseIm.setAttr("src", "examples/programs/gb/assets/icons/pause.svg");
+    pauseIm.setAttr("src", "src/assets/icons/pause.svg");
     let resetB: UI.Node* = tbBtn(gTools, "Reset");
     let muteB: UI.Node* = gTools.box();
     muteB.setAttr("class", "tbb tbicon");
     muteB.setAttr("data-nodrag", "1");
     let muteIm: UI.Node* = muteB.newChild("img");
     muteIm.setAttr("class", "ico");
-    muteIm.setAttr("src", "examples/programs/gb/assets/icons/sound.svg");
-    let fastB: UI.Node* = iconBtn(gTools, "tbb tbicon", "examples/programs/gb/assets/icons/fast.svg");
+    muteIm.setAttr("src", "src/assets/icons/sound.svg");
+    let fastB: UI.Node* = iconBtn(gTools, "tbb tbicon", "src/assets/icons/fast.svg");
     let palB: UI.Node* = tbBtn(gTools, "Colour");
-    let saveB: UI.Node* = iconBtn(gTools, "tbb tbicon", "examples/programs/gb/assets/icons/states.svg");      // opens the save-state slots; the Save / Load keys use the selected slot
+    let saveB: UI.Node* = iconBtn(gTools, "tbb tbicon", "src/assets/icons/states.svg");      // opens the save-state slots; the Save / Load keys use the selected slot
     let loadB: UI.Node* = tbBtn(gTools, "Load");
     loadB.setAttr("hidden", "hidden");
     let padB: UI.Node* = tbBtn(gTools, "Pad");
@@ -661,7 +661,7 @@ function main(argc: int, argv: char**) => int {
     let iconId: u32 = 0;
     let last: u64 = Time.monotonicNs();
     let frameS: double = 0.0167427;          // same frame time on both machines
-    if (mute) { muteIm.setAttr("src", "examples/programs/gb/assets/icons/muted.svg"); }
+    if (mute) { muteIm.setAttr("src", "src/assets/icons/muted.svg"); }
     if (padOn) { padB.setText("Pad: on"); }
 
     let dbgFrame: int = 0;
@@ -855,7 +855,7 @@ function main(argc: int, argv: char**) => int {
                     sndFlush(&ctx);
                     prevKeys = 0;
                     paused = false;
-                    pauseIm.setAttr("src", "examples/programs/gb/assets/icons/pause.svg");
+                    pauseIm.setAttr("src", "src/assets/icons/pause.svg");
                     acc = 0.0;
                     playAcc = 0.0;
                     thumbAcc = 0.0;
@@ -941,7 +941,7 @@ function main(argc: int, argv: char**) => int {
                     mute = (G_MUTE != 0);
                     pal = G_PAL;
                     padOn = (G_PAD != 0);
-                    if (mute) { muteIm.setAttr("src", "examples/programs/gb/assets/icons/muted.svg"); } else { muteIm.setAttr("src", "examples/programs/gb/assets/icons/sound.svg"); }
+                    if (mute) { muteIm.setAttr("src", "src/assets/icons/muted.svg"); } else { muteIm.setAttr("src", "src/assets/icons/sound.svg"); }
                     if (padOn) { padB.setText("Pad: on"); } else { padB.setText("Pad"); }
                     clearTex(pen);
                     searchIn.setValue("");
@@ -1573,7 +1573,7 @@ function main(argc: int, argv: char**) => int {
 
                 if (pauseB.clicked || picked == 10 || win.keyPressed(BIND[13])) {
                     paused = !paused;
-                    if (paused) { pauseIm.setAttr("src", "examples/programs/gb/assets/icons/play.svg"); } else { pauseIm.setAttr("src", "examples/programs/gb/assets/icons/pause.svg"); }
+                    if (paused) { pauseIm.setAttr("src", "src/assets/icons/play.svg"); } else { pauseIm.setAttr("src", "src/assets/icons/pause.svg"); }
                     if (paused) {
                         ctx.em.lock();
                         flushSave(&gb, &adv, kind, savePath.cstr(), false);
@@ -1590,7 +1590,7 @@ function main(argc: int, argv: char**) => int {
                 }
                 if (muteB.clicked || picked == 14 || win.keyPressed(BIND[15])) {
                     mute = !mute;
-                    if (mute) { muteIm.setAttr("src", "examples/programs/gb/assets/icons/muted.svg"); G_MUTE = 1; } else { muteIm.setAttr("src", "examples/programs/gb/assets/icons/sound.svg"); G_MUTE = 0; }
+                    if (mute) { muteIm.setAttr("src", "src/assets/icons/muted.svg"); G_MUTE = 1; } else { muteIm.setAttr("src", "src/assets/icons/sound.svg"); G_MUTE = 0; }
                 }
                 if (fastB.clicked || picked == 12) {
                     fastOn = !fastOn;

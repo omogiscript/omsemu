@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_mi.oms
+// src/cores/n64/n64_mi.oms
 // n64/n64_mi.oms  MIPS Interface: the interrupt controller. Devices call miRaise(bit); the CPU sees MI_INTR & MI_MASK as Cause.IP2.
 // Registers (base 0x04300000): 00 MODE | 04 VERSION | 08 INTR | 0C MASK.
 

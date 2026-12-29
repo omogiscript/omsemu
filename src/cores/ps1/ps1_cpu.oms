@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_cpu.oms
+// src/cores/ps1/ps1_cpu.oms
 // ps1/ps1_cpu.oms  MIPS R3000A interpreter.
 // Pipeline convention (state lives in ps1_mem.oms):
 //   between steps  PC = instruction to fetch next, NPC = the one after it.

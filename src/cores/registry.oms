@@ -1,5 +1,5 @@
-// examples/programs/gb/cores/registry.oms
-// [emu] examples/programs/gb/cores/registry.oms: which core opens which file. Included by emu.oms (textual paste, order matters).
+// src/cores/registry.oms
+// [emu] src/cores/registry.oms: which core opens which file. Included by emu.oms (textual paste, order matters).
 // Each plugin lists its own file types; nothing here names a console.
 
 // True when path ends in one of the ";" separated extensions in list (any letter case).

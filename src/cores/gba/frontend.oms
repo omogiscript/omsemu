@@ -1,5 +1,5 @@
-// examples/programs/gb/cores/gba/frontend.oms
-// [emu] examples/programs/gb/cores/gba/frontend.oms: Game Boy Advance: path test, ROM load, battery save. Included by emu.oms (textual paste, order matters).
+// src/cores/gba/frontend.oms
+// [emu] src/cores/gba/frontend.oms: Game Boy Advance: path test, ROM load, battery save. Included by emu.oms (textual paste, order matters).
 // True when the path ends in ".gba" (any letter case).
 function isGbaPath(path: char*) => bool {
     let n: int = 0;

@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1.oms
+// src/cores/ps1/ps1.oms
 // ps1.oms  PlayStation 1 core, imported by emu.oms as `module PS1 = import "ps1.oms";` (public API at the end of ps1/ps1_main.oms). `include` is a textual paste with no hoisting, so this order is the dependency order:
 // gpu before timers (dotDiv) and dma (gp0Write); spu / pad / cdrom before dma and bus; gte before cpu; bus last before cpu.
 module Console = import "standard/1/Console.oms";

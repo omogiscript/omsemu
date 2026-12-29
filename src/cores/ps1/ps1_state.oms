@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_state.oms
+// src/cores/ps1/ps1_state.oms
 // ps1/ps1_state.oms  full-machine save states (textually pasted into ps1.oms after ps1_main.oms).
 // One description of every field (stAll) is used for saving AND loading: stIo(x) writes x while saving and returns the stored value while loading.
 // NOT in a state: BIOS ROM, the CD image (the game is already inserted when a state is loaded), the memory card (the .sav file is the truth,

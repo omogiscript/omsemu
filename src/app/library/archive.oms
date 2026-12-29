@@ -1,5 +1,5 @@
-// examples/programs/gb/app/library/archive.oms
-// [emu] examples/programs/gb/app/library/archive.oms: ROMs inside .zip files (GB, GBC, GBA, N64). Included by emu.oms.
+// ./app/library/archive.oms
+// [emu] ./app/library/archive.oms: ROMs inside .zip files (GB, GBC, GBA, N64). Included by emu.oms.
 // The first such file in the archive is the game.
 function isZipPath(path: char*) => bool { return hasExt(path, 122, 105, 112); }
 

@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_rsp.oms
+// src/cores/n64/n64_rsp.oms
 // n64/n64_rsp.oms  RSP registers (base 0x04040000) + HLE task runner. No RSP code is executed.
 // Regs: 00 MEM_ADDR | 04 DRAM_ADDR | 08 RD_LEN (DRAM->RSP) | 0C WR_LEN (RSP->DRAM) | 10 STATUS | 14 DMA_FULL | 18 DMA_BUSY | 1C SEMAPHORE | 0x40000 PC
 // STATUS bits: 0 halted, 1 broke, 2 dma busy, 3 dma full, 4 io busy, 5 single step, 6 interrupt on break, 7..14 signals 0..7

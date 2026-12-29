@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_irq.oms
+// src/cores/ps1/ps1_irq.oms
 // ps1/ps1_irq.oms  interrupt controller (I_STAT / I_MASK)
 // IRQ lines: 0 VBLANK, 1 GPU, 2 CDROM, 3 DMA, 4 TMR0, 5 TMR1, 6 TMR2, 7 SIO0 (pad / memory card), 8 SIO1, 9 SPU, 10 lightpen
 let ISTAT: i64 = 0;

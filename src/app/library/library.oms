@@ -1,5 +1,5 @@
-// examples/programs/gb/app/library/library.oms
-// [emu] examples/programs/gb/app/library/library.oms: library entries: ids, names, add / remove, load / save, sort, filter. Included by emu.oms (textual paste, order matters).
+// ./app/library/library.oms
+// [emu] ./app/library/library.oms: library entries: ids, names, add / remove, load / save, sort, filter. Included by emu.oms (textual paste, order matters).
 function pathAt(slot: int) => char* {
     return (&LPATH[slot * 260]) as char*;
 }

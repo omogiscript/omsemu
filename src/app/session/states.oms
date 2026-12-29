@@ -1,5 +1,5 @@
-// examples/programs/gb/app/session/states.oms
-// [emu] examples/programs/gb/app/session/states.oms: save states (per core, thumbs, Auto state). Included by emu.oms (textual paste, order matters).
+// ./app/session/states.oms
+// [emu] ./app/session/states.oms: save states (per core, thumbs, Auto state). Included by emu.oms (textual paste, order matters).
 // ================= save states =================
 // Per game and profile: slot 0 = Auto (the resume point: written when you leave the game and every 20 s),
 // slots 1..7 = manual. Files: states/<id>.auto.state, <id>.state (slot 1), <id>.s2.state ... and, with the frame

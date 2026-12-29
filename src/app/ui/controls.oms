@@ -1,5 +1,5 @@
-// examples/programs/gb/app/ui/controls.oms
-// [emu] examples/programs/gb/app/ui/controls.oms: data-driven on-screen controls. Included by emu.oms after ui_helpers.oms (textual paste).
+// ./app/ui/controls.oms
+// [emu] ./app/ui/controls.oms: data-driven on-screen controls. Included by emu.oms after ui_helpers.oms (textual paste).
 //
 // A core does not own any buttons: it DESCRIBES the controls it needs (ctlSpec below fills the CT_* table, one row per widget) and
 // the app builds them from a fixed pool of nodes. A widget is a button, a d-pad (4 buttons) or an analog/digital stick, anchored to a

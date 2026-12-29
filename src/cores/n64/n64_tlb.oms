@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_tlb.oms
+// src/cores/n64/n64_tlb.oms
 // n64/n64_tlb.oms  Address translation + the 32 entry TLB.
 // kseg0 / kseg1 (0x80000000..0xBFFFFFFF) are a fixed window onto physical memory. kuseg / ksseg / kseg3 go through the TLB (Zelda OoT/MM and others use it).
 // n64Translate returns the physical address, or -1 after setting N64_FAULT: cpuStep (n64_cpu.oms) then raises the TLB exception.

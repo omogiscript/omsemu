@@ -1,7 +1,7 @@
-// examples/programs/gb/tools/ps1_test.oms
+// ./tools/ps1_test.oms
 // ps1_test.oms  self test without any BIOS or disc files. Run from the folder that holds ps1.oms.
 // Optional: put a homebrew file at test/hello.psexe to run it too.
-include "../cores/ps1/ps1.oms";
+include ".src/cores/ps1/ps1.oms";
 
 let FAILS: int = 0;
 

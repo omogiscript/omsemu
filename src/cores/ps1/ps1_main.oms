@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_main.oms
+// src/cores/ps1/ps1_main.oms
 // ps1/ps1_main.oms  reset, stepping, frame loop and the public API for emu.oms.
 // Timing: CPI = 2 cycles per instruction, devices are advanced in batches of >= 64 cycles.
 // One frame = 33868800 / 60 = 564480 cycles = 282240 instructions.

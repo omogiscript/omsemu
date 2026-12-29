@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_pad.oms
+// src/cores/ps1/ps1_pad.oms
 // ps1/ps1_pad.oms  SIO0: digital pad + one memory card on port 1.
 // Registers: 0x1F801040 data, 0x1F801044 stat, 0x1F801048 mode, 0x1F80104A ctrl, 0x1F80104E baud.
 // Pad exchange (one byte per write to DATA):  01 -> FF | 42 -> 41 | 00 -> 5A | 00 -> buttons lo | 00 -> buttons hi

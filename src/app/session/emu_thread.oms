@@ -1,5 +1,5 @@
-// examples/programs/gb/app/session/emu_thread.oms
-// [emu] examples/programs/gb/app/session/emu_thread.oms: emulation thread. Included by emu.oms (textual paste, order matters).
+// ./app/session/emu_thread.oms
+// [emu] ./app/session/emu_thread.oms: emulation thread. Included by emu.oms (textual paste, order matters).
 function emuThread(arg: void*) => u32 {
     let c: EmuCtx* = arg as EmuCtx*;
     let last: u64 = Time.monotonicNs();

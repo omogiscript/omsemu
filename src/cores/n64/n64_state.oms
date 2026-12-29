@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_state.oms
+// src/cores/n64/n64_state.oms
 // n64/n64_state.oms  Save states (one flat buffer, like ps1StatePtr / ps1SaveState) and the battery-save blob.
 // State = magic + ROM checksum + every piece of core state (CPU, COP0/1, TLB, MI, SP, VI, AI, PI, SI, RDP, display-list segments, save memory) + RDRAM (8 MB) + DMEM/IMEM/PIF RAM.
 // ONE function (n64StateBody) both writes and reads: stV(x) stores x when saving and returns the value read when loading, so the two directions can never drift apart.

@@ -1,5 +1,5 @@
-// examples/programs/gb/app/library/game_load.oms
-// [emu] examples/programs/gb/app/library/game_load.oms: loadGame / flushSave. Included by emu.oms (textual paste, order matters).
+// ./app/library/game_load.oms
+// [emu] ./app/library/game_load.oms: loadGame / flushSave. Included by emu.oms (textual paste, order matters).
 // Loads a ROM into the matching core. Returns 0 = failed, else the Core id. The caller sets savePath first (gameFile()).
 function loadGame(gb: GB.GameBoy*, adv: GBA.GameBoyAdvance*, path: char*, savePath: Str.String*) => int {
     let kind: int = 0;

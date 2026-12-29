@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_gte.oms
+// src/cores/ps1/ps1_gte.oms
 // ps1/ps1_gte.oms  COP2 / GTE: 32 data + 32 control registers and all 22 commands.
 // Register layout, FLAG bits and the command word layout follow psx-spx:
 //   cmd bits: 0-5 opcode | 10 lm | 13-14 translation vector | 15-16 multiply vector | 17-18 multiply matrix | 19 sf

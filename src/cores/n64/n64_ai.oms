@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_ai.oms
+// src/cores/n64/n64_ai.oms
 // n64/n64_ai.oms  Audio Interface (base 0x04500000): 00 DRAM_ADDR | 04 LEN | 08 CONTROL | 0C STATUS | 10 DACRATE | 14 BITRATE
 // The game queues up to two buffers (DRAM address + length in bytes, 16 bit stereo big-endian PCM). Every emulated frame the DAC "plays" freq / 60 frames
 // from the queue (silence when empty), a finished buffer raises the AI interrupt. The played frames are resampled from 48681812 / (DACRATE + 1) Hz to

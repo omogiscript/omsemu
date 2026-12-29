@@ -1,5 +1,5 @@
-// examples/programs/gb/app/session/audio_debug.oms
-// [emu] examples/programs/gb/app/session/audio_debug.oms: EmuCtx, sound push, WAV / tone debug, Auto-state writer thread. Included by emu.oms (textual paste, order matters).
+// ./app/session/audio_debug.oms
+// [emu] ./app/session/audio_debug.oms: EmuCtx, sound push, WAV / tone debug, Auto-state writer thread. Included by emu.oms (textual paste, order matters).
 // ---------- emulation thread ----------
 // The window thread (main) does UI, input and drawing. This thread runs the core, feeds the sound, flushes the battery
 // save every second and writes the Auto state every 20 s. Whoever touches gb / adv / SAVEBUF holds ctx.em.

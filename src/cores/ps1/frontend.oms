@@ -1,5 +1,5 @@
-// examples/programs/gb/cores/ps1/frontend.oms
-// [emu] examples/programs/gb/cores/ps1/frontend.oms: PlayStation: program start, screenshot, memory cards. Included by emu.oms (textual paste, order matters).
+// src/cores/ps1/frontend.oms
+// [emu] src/cores/ps1/frontend.oms: PlayStation: program start, screenshot, memory cards. Included by emu.oms (textual paste, order matters).
 // ---------- PlayStation helpers ----------
 // Copies the core's picture for the window thread. Call from the thread that holds ctx.em (and ctx.fm).
 function psGrab() => void {
@@ -67,7 +67,7 @@ function psStart(path: char*) => bool {
         if (sz > 1048576) {
             ok = PS1.ps1Init(PS1_BIOS);
             if (!ok) {
-                Console.println("ps1: a CD image needs a real BIOS at examples/programs/gb/cores/ps1/bios.bin");
+                Console.println("ps1: a CD image needs a real BIOS at src/cores/ps1/bios.bin");
             } else {
                 let dp: Str.String;                         // kept alive on purpose: the CD reader opens this path per sector
                 dp.append(path);

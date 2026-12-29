@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64.oms
+// src/cores/n64/n64.oms
 // n64.oms  Nintendo 64 core for Omogi Emu, imported by emu.oms (or n64_run.oms) as `module N64 = import "n64.oms";`
 // Public API is at the end of n64/n64_main.oms.  `include` is a textual paste with no hoisting, so this order is the dependency order:
 //   mem (ALL global state + helpers) -> mi (interrupts) -> tlb -> cp1 -> rdp -> gfx_hle -> audio_hle -> rsp (HLE task runner)

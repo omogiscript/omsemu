@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_bus.oms
+// src/cores/n64/n64_bus.oms
 // n64/n64_bus.oms  Physical memory map. busReadN / busWriteN take a PHYSICAL address (n64Translate already ran).
 //   0x00000000 RDRAM (8 MB) | 0x03F00000 RDRAM regs (stub) | 0x04000000 RSP DMEM | 0x04001000 RSP IMEM | 0x04040000 SP regs | 0x04080000 SP_PC
 //   0x04100000 DPC regs (stub: HLE does not use RDP command lists) | 0x04300000 MI | 0x04400000 VI | 0x04500000 AI | 0x04600000 PI

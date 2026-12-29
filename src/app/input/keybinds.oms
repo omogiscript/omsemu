@@ -1,5 +1,5 @@
-// examples/programs/gb/app/input/keybinds.oms
-// [emu] examples/programs/gb/app/input/keybinds.oms: key bindings, settings.txt save / load. Included by emu.oms (textual paste, order matters).
+// ./app/input/keybinds.oms
+// [emu] ./app/input/keybinds.oms: key bindings, settings.txt save / load. Included by emu.oms (textual paste, order matters).
 // ---- key bindings (GLFW key codes), one set per profile, saved in settings.txt ----
 // Actions 0-9 are the buttons: 0 Right 1 Left 2 Up 3 Down 4 A 5 B 6 Select 7 Start 8 L 9 R (L / R: GBA only).
 // 10 fast-forward (hold) 11 save state 12 load state 13 pause 14 reset 15 mute 16 colour palette.

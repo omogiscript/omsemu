@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_cpu.oms
+// src/cores/n64/n64_cpu.oms
 // n64/n64_cpu.oms  VR4300 (MIPS III, 64 bit) interpreter. One instruction per cpuStep, 1 cycle each (Count ticks every 2 cycles).
 // Branch model: cpuStep advances PC/NPC BEFORE executing, so while an instruction runs, PC = the delay slot / next instruction and NPC = one after.
 // A taken branch sets NPC = target; the delay slot then runs and the next fetch comes from the target.

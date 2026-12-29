@@ -1,4 +1,4 @@
-// examples/programs/gb/app/ui/browser.oms
+// ./app/ui/browser.oms
 // emu/browser.oms: in-app file and folder browser. Android has no system file dialog (Dialogs.oms returns "" there),
 // so Add game and Scan folder open this screen instead. State and folder reading live here; the buttons are built
 // and handled in emu.oms (screen 5).

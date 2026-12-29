@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_cdrom.oms
+// src/cores/ps1/ps1_cdrom.oms
 // ps1/ps1_cdrom.oms  CD-ROM controller: 4-bank register file, parameter / response / data FIFOs, delayed responses.
 // No real disc access: sectors are zero filled (hook: cdFillSector). CD_DISC = false answers GetID with "no disc".
 // Registers (byte wide): 1800 index/status | 1801 cmd / response | 1802 param / data | 1803 request, IRQ enable / flag.

@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_dma.oms
+// src/cores/ps1/ps1_dma.oms
 // ps1/ps1_dma.oms  DMA controller. Transfers run instantly when started (CHCR.24 + trigger rules), then DICR / IRQ3 are updated.
 // Channels: 0 MDECin, 1 MDECout, 2 GPU, 3 CDROM, 4 SPU, 5 PIO, 6 OTC (ordering table clear).
 // Must come AFTER ps1_gpu.oms, ps1_spu.oms, ps1_cdrom.oms.

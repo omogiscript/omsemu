@@ -1,5 +1,5 @@
-// examples/programs/gb/cores/n64/frontend.oms
-// [emu] examples/programs/gb/cores/n64/frontend.oms: Nintendo 64: start, battery save. Included by emu.oms (textual paste, order matters).
+// src/cores/n64/frontend.oms
+// [emu] src/cores/n64/frontend.oms: Nintendo 64: start, battery save. Included by emu.oms (textual paste, order matters).
 // ---------- Nintendo 64 helpers (core: n64.oms) ----------
 // ROMs: .z64 / .n64 / .v64. The core reports its picture like the PS1 one, so it is copied into PSSHOW and drawn the same way.
 let N64SAVE: u8[165892];       // battery save blob: type + EEPROM + SRAM + FlashRAM, one file per game (saves/<id>.sav)

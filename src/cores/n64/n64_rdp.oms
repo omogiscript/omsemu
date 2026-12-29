@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_rdp.oms
+// src/cores/n64/n64_rdp.oms
 // n64/n64_rdp.oms  Reality Display Processor: software rasterizer driven by 64 bit commands (w0, w1).
 // n64_gfx_hle.oms forwards RDP commands to rdpCommand(), calls rdpTexRect() for texture rectangles and rdpTriangle() for triangles it already transformed.
 // DONE: colour image / Z image / texture image, scissor, fill rect (+ 1 cycle flat rect), tiles (SET_TILE / SET_TILESIZE), TMEM loads (LOAD_BLOCK / LOAD_TILE / LOAD_TLUT),

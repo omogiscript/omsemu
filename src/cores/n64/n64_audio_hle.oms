@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_audio_hle.oms
+// src/cores/n64/n64_audio_hle.oms
 // n64/n64_audio_hle.oms  High level emulation of the RSP audio microcode (libultra ABI list -> 16 bit stereo PCM in RDRAM; n64_ai.oms plays it).
 // Two command tables are supported. A command is two big-endian words: w1 (cmd<<24 | flags<<16 | arg) and w2.
 //  ABI1 (plain libultra):  01 ADPCM, 02 CLEARBUFF, 03 ENVMIXER, 04 LOADBUFF, 05 RESAMPLE, 06 SAVEBUFF, 07 SEGMENT, 08 SETBUFF, 09 SETVOL,

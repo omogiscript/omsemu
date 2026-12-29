@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_vi.oms
+// src/cores/n64/n64_vi.oms
 // n64/n64_vi.oms  Video Interface: scans the framebuffer in RDRAM out to N64_FB (RGBA bytes) once per frame and raises the VI interrupt.
 // Regs (base 0x04400000): 00 STATUS | 04 ORIGIN | 08 WIDTH | 0C V_INTR | 10 CURRENT | 14 BURST | 18 V_SYNC | 1C H_SYNC | 20 LEAP | 24 H_START | 28 V_START | 2C V_BURST | 30 X_SCALE | 34 Y_SCALE
 // STATUS bits 0-1: pixel format (0 blank, 2 = RGBA5551, 3 = RGBA8888), bit 6 = interlaced (serrate).

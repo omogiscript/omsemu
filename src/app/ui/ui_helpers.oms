@@ -1,5 +1,5 @@
-// examples/programs/gb/app/ui/ui_helpers.oms
-// [emu] examples/programs/gb/app/ui/ui_helpers.oms: UI builders, theme, icon, profile cards. Included by emu.oms (textual paste, order matters).
+// ./app/ui/ui_helpers.oms
+// [emu] ./app/ui/ui_helpers.oms: UI builders, theme, icon, profile cards. Included by emu.oms (textual paste, order matters).
 // A real <button> with the "btn" class. With the patched Ui (button = styled box) CSS reaches it fully;
 // with the old Ui it still works, only drawn by the native widget.
 function mkBtn(par: UI.Node*, t: char*) => UI.Node* {

@@ -1,5 +1,5 @@
-// examples/programs/gb/cores/gb/frontend.oms
-// [emu] examples/programs/gb/cores/gb/frontend.oms: Game Boy / Game Boy Color: ROM load, battery save. Included by emu.oms (textual paste, order matters).
+// src/cores/gb/frontend.oms
+// [emu] src/cores/gb/frontend.oms: Game Boy / Game Boy Color: ROM load, battery save. Included by emu.oms (textual paste, order matters).
 // Reads a GB file into RBUF. Returns the byte count, or -1 on failure.
 function loadFile(path: char*) => int {
     let f: IO.File;

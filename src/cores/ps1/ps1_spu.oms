@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_spu.oms
+// src/cores/ps1/ps1_spu.oms
 // ps1/ps1_spu.oms  SPU register file + 512 KB sound RAM + basic synthesis (ADPCM voices, ADSR, volumes, 44.1 kHz stereo into SPU_OUT).
 // Register index = (addr - 0x1F801C00) >> 1.  SPUCNT 0x1F801DAA, SPUSTAT 0x1F801DAE, transfer addr 0x1F801DA6, data FIFO 0x1F801DA8.
 

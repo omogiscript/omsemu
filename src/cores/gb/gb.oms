@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/gb/gb.oms
+// src/cores/gb/gb.oms
 /// Game Boy (DMG) and Game Boy Color (CGB) core: CPU, bus, PPU, timers, interrupts, mappers (none, MBC1, MBC2, MBC3 + RTC, MBC5),
 /// four-channel APU with 44.1 kHz stereo output, serial capture, Gameboy Doctor trace.
 /// CGB (header flag 0x143 bit 7): 2 VRAM banks, 8 WRAM banks, colour palettes, tile attributes, double speed, HDMA/GDMA.

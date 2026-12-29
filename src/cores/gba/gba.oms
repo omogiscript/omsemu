@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/gba/gba.oms
+// src/cores/gba/gba.oms
 /// Game Boy Advance core, stage 1: ARM7TDMI (ARM + THUMB), memory bus, interrupts, scanline timing,
 /// a high-level BIOS subset (no BIOS file needed) and the LCD for BG modes 0, 1 (text layers), 3, 4 and 5.
 /// Also DMA 0-3 (immediate, VBlank and HBlank start; transfers take no emulated time), timers 0-3, 128K flash save memory, Direct Sound A/B.

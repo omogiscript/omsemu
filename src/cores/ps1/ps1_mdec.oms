@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_mdec.oms
+// src/cores/ps1/ps1_mdec.oms
 // ps1/ps1_mdec.oms  MDEC (motion decoder) for FMVs. Include after ps1_cdrom.oms and BEFORE ps1_dma.oms / ps1_bus.oms.
 // Registers: 0x1F801820 command / parameter (write), data (read); 0x1F801824 control (write), status (read).
 // DMA: channel 0 (RAM -> MDEC) calls mdecWriteWord(word) per word, channel 1 (MDEC -> RAM) calls mdecReadWord() per word.

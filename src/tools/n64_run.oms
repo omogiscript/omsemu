@@ -1,8 +1,8 @@
-// examples/programs/gb/tools/n64_run.oms
+// ./tools/n64_run.oms
 // n64_run.oms  Headless runner: boots a ROM, runs until the core stops (n64Todo) or MAX_FRAMES, then reports.
 // Run from the project root:   os n64_run.oms
 // Edit ROM_PATH below. A "n64 STOP at PC=... : <what>" line tells you which block to write next.
-module N64 = import "../cores/n64/n64.oms";
+module N64 = import ".src/cores/n64/n64.oms";
 module Console = import "standard/1/Console.oms";
 
 const ROM_PATH: char* = "examples/n64/rom.z64";

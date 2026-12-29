@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_save.oms
+// src/cores/n64/n64_save.oms
 // n64/n64_save.oms  Cartridge save memory. The ROM header does NOT say which type a game uses, so N64_SAVE_TYPE must be set per game.
 //   0 none | 1 EEPROM 4 Kbit (512 B) | 2 EEPROM 16 Kbit (2 KB) | 3 SRAM 256 Kbit (32 KB, on the PI bus at 0x08000000) | 4 FlashRAM 1 Mbit (128 KB)
 // DONE: SRAM through PI DMA and direct reads, EEPROM storage (the PIF commands are in n64_si_pif.oms).

@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_loader.oms
+// src/cores/n64/n64_loader.oms
 // n64/n64_loader.oms  ROM loading and the HLE boot (replaces the PIF ROM + IPL3 boot code).
 // What the real boot does, and what we do instead:
 //   PIF ROM: copies ROM[0..0xFFF] into RSP DMEM and jumps to 0xA4000040 (IPL3). -> we copy it (so DMEM looks right) and skip IPL3.

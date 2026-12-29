@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_si_pif.oms
+// src/cores/n64/n64_si_pif.oms
 // n64/n64_si_pif.oms  Serial Interface (base 0x04800000) + PIF joybus HLE. The PIF is never emulated: we only parse the command block the game DMAs in.
 // SI regs: 00 DRAM_ADDR | 04 PIF_ADDR_RD64B (start PIF -> RDRAM DMA) | 10 PIF_ADDR_WR64B (start RDRAM -> PIF DMA) | 18 STATUS (write = ack interrupt)
 // PIF RAM block (64 bytes): per channel `tx rx cmd tx-data...  rx-data...`; tx = 0 skip channel, 0xFE end of list, 0xFF padding. Channels 0-3 controllers, 4 = EEPROM.

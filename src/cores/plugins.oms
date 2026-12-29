@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/plugins.oms
+// src/cores/plugins.oms
 // The built-in emulators. The order fixes their ids (GB 1, GBA 2, PS1 3, N64 4), which the library stores.
 function registerCores(gb: GB.GameBoy*, adv: GBA.GameBoyAdvance*) => void {
     let a: GbCore* = new GbCore();

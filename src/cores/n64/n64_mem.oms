@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_mem.oms
+// src/cores/n64/n64_mem.oms
 // n64/n64_mem.oms  ALL global state of the core (so every later file can see it), byte helpers, logging and the n64Todo stop.
 // The N64 is BIG-ENDIAN: RDRAM / ROM / DMEM hold the bytes exactly as the console does, and n64Be32 / n64Put32 assemble words.
 

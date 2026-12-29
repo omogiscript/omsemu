@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_gpu.oms
+// src/cores/ps1/ps1_gpu.oms
 // ps1/ps1_gpu.oms  GPU: GP0 / GP1 command processing, VRAM transfers and a software rasteriser.
 // Done: flat / gouraud / textured (4, 8, 15 bit + CLUT) triangles and quads, rectangles, lines and polylines,
 //       semi-transparency (4 modes), mask bit, texture window, drawing area / offset, fill, VRAM copies, 15 and 24 bit display.

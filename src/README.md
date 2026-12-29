@@ -1,6 +1,6 @@
 # Emulator
 
-Run: `oms examples/programs/gb/emu.oms`
+Run: `oms ./emu.oms`
 
 | Folder | Holds |
 |---|---|

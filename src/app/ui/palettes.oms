@@ -1,5 +1,5 @@
-// examples/programs/gb/app/ui/palettes.oms
-// [emu] examples/programs/gb/app/ui/palettes.oms: GB palettes. Included by emu.oms (textual paste, order matters).
+// ./app/ui/palettes.oms
+// [emu] ./app/ui/palettes.oms: GB palettes. Included by emu.oms (textual paste, order matters).
 function setPal(p: int, s: int, r: int, g: int, b: int) => void {
     let i: int = (p * 4 + s) * 3;
     PAL[i] = r as u8;

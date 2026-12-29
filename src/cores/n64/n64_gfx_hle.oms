@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/n64/n64_gfx_hle.oms
+// src/cores/n64/n64_gfx_hle.oms
 // n64/n64_gfx_hle.oms  High level emulation of the RSP graphics microcode: walks the display list and feeds the RDP (n64_rdp.oms).
 // RDP commands (ids 0xE4..0xFF) are identical in every microcode and are forwarded as they are. The GEOMETRY commands (vertices, matrices,
 // triangles, lights, geometry mode) differ per microcode, so we detect which one the game uploaded (GFX_UC):

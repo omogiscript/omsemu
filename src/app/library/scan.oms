@@ -1,5 +1,5 @@
-// examples/programs/gb/app/library/scan.oms
-// [emu] examples/programs/gb/app/library/scan.oms: folder scan. Included by emu.oms (textual paste, order matters).
+// ./app/library/scan.oms
+// [emu] ./app/library/scan.oms: folder scan. Included by emu.oms (textual paste, order matters).
 // True when the file starts with the PlayStation program header "PS-X EXE".
 function hasPsxHeader(path: char*) => bool {
     let ok: bool = false;

@@ -1,5 +1,5 @@
-// examples/programs/gb/app/storage/rom_io.oms
-// [emu] examples/programs/gb/app/storage/rom_io.oms: GB / GBA ROM and battery-save file I/O, audio decimate. Included by emu.oms (textual paste, order matters).
+// ./app/storage/rom_io.oms
+// [emu] ./app/storage/rom_io.oms: GB / GBA ROM and battery-save file I/O, audio decimate. Included by emu.oms (textual paste, order matters).
 // True when the path ends in ".gba" (any letter case).
 function isGbaPath(path: char*) => bool {
     let n: int = 0;

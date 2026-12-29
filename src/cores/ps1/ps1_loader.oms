@@ -1,4 +1,4 @@
-// examples/programs/gb/cores/ps1/ps1_loader.oms
+// src/cores/ps1/ps1_loader.oms
 // ps1/ps1_loader.oms  BIOS ROM loading, a no-BIOS stub, and PS-X EXE side-loading.
 // Include AFTER ps1_cpu.oms (needs ram32w and the CPU state).
 // With a real BIOS an EXE is held back until the BIOS reaches SHELL_PC (kernel is set up by then).
